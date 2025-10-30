@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Imagens e Campo de Texto</title>
+    <style>ANALISE SOBRE PADRÕES DE ENERGIA EM  RESIENCIAS
+
+Objetivo do projeto
+O objetivo principal da análise é entender como fatores diversos influenciam o consumo de energia nas residências, gerando insights para otimizar o uso de energia
+, reduzir custos e promover práticas mais sustentáveis. Por meio de um questionario.
+* Qual é o padrão de consumo entre os participantes?
+* Como o consumo de energia varia conforme a temperatura externa?
+* Qual é a influencia do número de pessoas na residência no consumo de energia
+* Quais horarios do dia apresentam
+* Quais horários do dia apresentam o maior pico de consumo de energia?
+* Qual é a relação entre o tipo de residência (casa, apartamento) e o consumo de energia?
+* Como o comportamento de consumo de energia varia entre diferentes faixas etárias e grupos socioeconômicos?
+
+
+
+
+
+
+        .download (3).png{
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .download (2).png
+            display: flex;
+            flex-wrap: wrap; /* Permite que as imagens quebrem a linha se não couberem */
+            gap: 10px; /* Espaço entre as imagens */
+            margin-bottom: 20px;
+        }
+        .download (1).png
+            flex: 1 1 calc(50% - 10px); /* Cada bloco ocupa cerca de 50% da largura do container, subtraindo o gap */
+            min-width: 150px; /* Largura mínima para garantir que não fiquem muito pequenas */
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            padding: 5px;
+            text-align: center;
+        }
+        .download.png{
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Minha Galeria Interativa</h1>
+
+        <div class="galeria">
+            <div class="imagem-bloco">
+                <img src="caminho/para/sua/imagem1.jpg" alt="Descrição da Imagem 1">
+                <p>Imagem 1</p>
+            </div>
+
+            <div class="imagem-bloco">
+                <img src="caminho/para/sua/imagem2.jpg" alt="Descrição da Imagem 2">
+                <p>Imagem 2</p>
+            </div>
+
+            <div class="imagem-bloco">
+                <img src="caminho/para/sua/imagem3.jpg" alt="Descrição da Imagem 3">
+                <p>Imagem 3</p>
+            </div>
+
+            <div class="imagem-bloco">
+                <img src="caminho/para/sua/imagem4.jpg" alt="Descrição da Imagem 4">
+                <p>Imagem 4</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="campo-texto-secao">
+            <h2>Comentário ou Feedback</h2>
+            <form>
+                <label for="texto_usuario">Digite seu texto aqui:</label><br>
+                <textarea id="texto_usuario" name="texto_usuario" rows="5" cols="50" placeholder="Insira seu texto..."></textarea><br>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+
+    </div>
+
+</body>
+</html>
